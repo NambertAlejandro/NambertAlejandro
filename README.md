@@ -1,58 +1,157 @@
 <div align="center">
 
-# Hi, I'm Nambert Alejandro Silva Eleuterio 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=Nambert%20Alejandro&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Automation%20%26%20Full-Stack%20Instructor&descAlignY=58&descSize=20" width="100%" alt="Nambert Alejandro — AI Automation and Full-Stack Instructor"/>
 
-### AI Automation & Full-Stack Instructor
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=760&lines=AI+agents+%26+automations+with+Claude+%2B+n8n;Full-stack+apps+with+React%2C+Node.js+%26+PostgreSQL;Teaching+live+cohorts+in+Portuguese%2C+English+%26+Spanish;Building+products+from+S%C3%A3o+Paulo+for+LATAM+%26+US+teams" alt="Typing introduction"/>
+</a>
 
-**Trilingual PT / EN / ES · São Paulo, Brazil · Remote LATAM**
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nambert--alejandro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nambert-alejandro)
-[![NAI Academy](https://img.shields.io/badge/NAI_Academy-Live-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://nai-academy.vercel.app)
-[![Email](https://img.shields.io/badge/Email-nambertalejandrose%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nambertalejandrose@gmail.com)
+<a href="https://www.linkedin.com/in/nambert-alejandro"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://nai-academy.vercel.app"><img src="https://img.shields.io/badge/NAI%20Academy-Live-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="NAI Academy"/></a>
+<a href="mailto:nambertalejandrose@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=NambertAlejandro&style=for-the-badge&color=1D4ED8&label=PROFILE+VIEWS" alt="Profile views"/>
+
+**🇧🇷 São Paulo, Brazil · 🌎 Remote LATAM / US · 🗣️ PT / EN / ES**
 
 </div>
 
 ---
 
-I teach full-stack development and AI for business to live cohorts, and I build and ship landing pages, websites and AI products with AI-assisted development.
+## 👋 About me
 
-## 🚀 What I do
+<table>
+<tr>
+<td width="58%" valign="top">
 
-| Area | Focus |
-| --- | --- |
-| 🤖 **AI automation & agents** | Claude power user & instructor · AI agents · automations with n8n · AI video |
-| 💻 **Full-stack development** | React front-ends, Node.js/Express & Fastify APIs, PostgreSQL/SQL |
-| 🧑‍🏫 **Teaching** | 8 cohorts taught at JYNX · ~20 students per class · 4 live sessions/week, in PT / EN / ES |
+I teach **full-stack development** and **AI for business** to live cohorts at **JYNX**, and I build and ship websites, systems and AI products end to end.
 
-## ⭐ Featured work
+- 🧑‍🏫 **8 cohorts taught** · ~20 students per class · 4 live sessions/week
+- 🤖 Claude power user & instructor · AI agents · n8n automations · AI video
+- 🌎 Simultaneous interpretation in **Portuguese, English and Spanish** — EN/ES at C1 level
+- 🎓 BYU Pathway — Information Technology *(in progress)*
 
-- **[NAI Academy](https://nai-academy.vercel.app)** — my AI academy product, live on Vercel.
-- **[Dashboard-de-Controle-de-Estoque](https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque)** — inventory control dashboard in React + Vite, with charts, barcode scanning and PDF reports. [Live](https://dashboard-de-controle-de-estoque.vercel.app)
-- **[Dashboard-de-Controle-de-Estoque-BACK](https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque-BACK)** — its API: Node.js + Fastify, JWT auth and PostgreSQL (Neon).
-- **[eleuterio-s-poedeiras](https://github.com/NambertAlejandro/eleuterio-s-poedeiras)** — poultry farm management app in TypeScript with Supabase/PostgreSQL, offline-first PWA. [Live](https://eleuteriospoedeiras.vercel.app)
-- **[backend-users-express](https://github.com/NambertAlejandro/backend-users-express)** — REST API with Node.js + Express for user management.
+</td>
+<td width="42%" valign="top">
 
-## 🧰 Stack
+### 🔭 Currently
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-AI_Agents-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+- Building AI products at **NAI Academy**
+- Teaching React, backend, PostgreSQL and AI
+- Shipping real systems for real users
+
+### 💼 Open to
+
+**Remote contract work** with LATAM/US teams in:
+
+`AI Automation` · `AI Instruction` · `Full-Stack`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 Inventory Control Dashboard
+
+Real inventory system with charts, barcode scanning and PDF reports.
+
+`React` `Vite` `JavaScript`
+
+<a href="https://dashboard-de-controle-de-estoque.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Open-06B6D4?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
+<a href="https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Inventory API
+
+Backend for the inventory system, with JWT authentication and a PostgreSQL database.
+
+`Node.js` `Fastify` `JWT` `PostgreSQL` `Neon`
+
+<a href="https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque-BACK"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐔 Eleuterio's Poedeiras
+
+Poultry farm management app, designed as an offline-first PWA.
+
+`TypeScript` `Supabase` `PostgreSQL` `PWA`
+
+<a href="https://eleuteriospoedeiras.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Open-06B6D4?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
+<a href="https://github.com/NambertAlejandro/eleuterio-s-poedeiras"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Users REST API
+
+User management backend built as a REST API.
+
+`Node.js` `Express` `REST API`
+
+<a href="https://github.com/NambertAlejandro/backend-users-express"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🎓 [NAI Academy](https://nai-academy.vercel.app)
+
+My AI academy product, live on Vercel — where I turn AI into practical products and training.
+
+</div>
+
+---
+
+## 🧰 Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,nodejs,express,postgres,supabase,vercel,git,github&theme=dark" alt="Tech stack icons"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Claude-AI%20Agents-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI Agents"/>
+<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Automation"/>
+<img src="https://img.shields.io/badge/Fastify-API-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify"/>
+<img src="https://img.shields.io/badge/JWT-Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+
+</div>
+
+---
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NambertAlejandro&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NambertAlejandro&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-🎓 BYU Pathway — Information Technology (in progress) · 🌎 English & Spanish C1
+### 🤝 Let's build something useful with AI
 
-💼 Open to remote LATAM/US contract work: AI automation, AI instruction, full-stack
+**[LinkedIn](https://www.linkedin.com/in/nambert-alejandro)** · **[NAI Academy](https://nai-academy.vercel.app)** · **[nambertalejandrose@gmail.com](mailto:nambertalejandrose@gmail.com)**
 
-📫 [nambertalejandrose@gmail.com](mailto:nambertalejandrose@gmail.com) · [linkedin.com/in/nambert-alejandro](https://www.linkedin.com/in/nambert-alejandro)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
