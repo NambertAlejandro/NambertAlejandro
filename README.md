@@ -1,146 +1,64 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Nambert Alejandro — AI Automation and Full-Stack Instructor"/>
+<img width="100%" alt="Banner: Nambert Alejandro" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:4F46E5,100:06B6D4&text=Nambert%20Alejandro&fontColor=FFFFFF&fontSize=56&fontAlignY=36&desc=AI%20Automation%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20IA&descSize=20&descAlignY=58&animation=fadeIn" />
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=760&lines=AI+agents+%26+automations+with+Claude+%2B+n8n;Full-stack+apps+with+React%2C+Node.js+%26+PostgreSQL;Teaching+live+cohorts+in+Portuguese%2C+English+%26+Spanish;Building+products+from+S%C3%A3o+Paulo+for+LATAM+%26+US+teams" alt="Typing introduction"/>
-</a>
+<img alt="Automações com IA, apps full-stack e criativos guiados por dados" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=720&lines=Automa%C3%A7%C3%B5es+e+agentes+com+IA;Apps+full-stack+com+React%2C+Node.js+e+PostgreSQL;An%C3%BAncios+e+criativos+UGC+com+IA;Testar%2C+medir%2C+melhorar" />
 
-<br/>
+[![Instagram](https://img.shields.io/badge/Instagram-%40alejandro__silva__ia-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/alejandro_silva_ia)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nambert-alejandro)
+[![GitHub](https://img.shields.io/badge/GitHub-NambertAlejandro-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NambertAlejandro)
+[![NAI Academy](https://img.shields.io/badge/NAI%20Academy-Live-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://nai-academy.vercel.app)
 
-<a href="https://www.linkedin.com/in/nambert-alejandro"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://nai-academy.vercel.app"><img src="https://img.shields.io/badge/NAI%20Academy-Live-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="NAI Academy"/></a>
-<a href="mailto:nambertalejandrose@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=NambertAlejandro&style=for-the-badge&color=1D4ED8&label=PROFILE+VIEWS" alt="Profile views"/>
-
-**🇧🇷 São Paulo, Brazil · 🌎 Remote LATAM / US · 🗣️ PT / EN / ES**
+**🇧🇷 São Paulo, Brasil · 🌎 Remote LATAM / US · 🗣️ PT / EN / ES**
 
 </div>
 
----
+## 👋 Olá, eu sou Nambert Alejandro
 
-## 👋 About me
+Sou instrutor de **full-stack e IA** na **JYNX** — 8 turmas ensinadas, ~20 alunos por turma, 4 sessões ao vivo por semana. Construo sites, sistemas e produtos com IA de ponta a ponta, e trabalho com anúncios e criativos guiados por dados.
 
-<table>
-<tr>
-<td width="58%" valign="top">
+- 🤖 **Automação com IA:** agentes com Claude, fluxos no n8n e IA para acelerar o dia a dia
+- 💻 **Full-stack:** React, Node.js, PostgreSQL e sistemas reais no ar
+- 📊 **Análise:** métricas, funil e diagnóstico de campanhas
+- 🎬 **Criativos:** roteiros e vídeos UGC feitos com IA
+- 🌎 **Idiomas:** interpretação simultânea em português, inglês e espanhol (EN/ES em nível C1)
+- 🎓 **Formação:** BYU Pathway — Information Technology *(em andamento)*
 
-I teach **full-stack development** and **AI for business** to live cohorts at **JYNX**, and I build and ship websites, systems and AI products end to end.
+## 🛠️ Ferramentas
 
-- 🧑‍🏫 **8 cohorts taught** · ~20 students per class · 4 live sessions/week
-- 🤖 Claude power user & instructor · AI agents · n8n automations · AI video
-- 🌎 Simultaneous interpretation in **Portuguese, English and Spanish** — EN/ES at C1 level
-- 🎓 BYU Pathway — Information Technology *(in progress)*
+![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-AI%20Agents-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-</td>
-<td width="42%" valign="top">
+## 🚀 Projetos em destaque
 
-### 🔭 Currently
+| Projeto | O que faz |
+| :-- | :-- |
+| [**Dashboard de Controle de Estoque**](https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque) | Sistema real de estoque em React + Vite, com gráficos, leitura de código de barras e relatórios em PDF · [Demo ao vivo](https://dashboard-de-controle-de-estoque.vercel.app) |
+| [**Inventory API**](https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque-BACK) | API Node.js + Fastify com autenticação JWT e PostgreSQL (Neon) |
+| [**Eleuterio's Poedeiras**](https://github.com/NambertAlejandro/eleuterio-s-poedeiras) | App de gestão de granja em TypeScript + Supabase/PostgreSQL, PWA offline-first · [Demo ao vivo](https://eleuteriospoedeiras.vercel.app) |
+| [**Users REST API**](https://github.com/NambertAlejandro/backend-users-express) | Backend de gestão de usuários em Node.js + Express |
+| [**NAI Academy**](https://nai-academy.vercel.app) | Meu produto de IA no ar: treinamento e produtos práticos com inteligência artificial |
 
-- Building AI products at **NAI Academy**
-- Teaching React, backend, PostgreSQL and AI
-- Shipping real systems for real users
-
-### 💼 Open to
-
-**Remote contract work** with LATAM/US teams in:
-
-`AI Automation` · `AI Instruction` · `Full-Stack`
-
-</td>
-</tr>
-</table>
-
----
-
-## 🚀 Featured work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📦 Inventory Control Dashboard
-
-Real inventory system with charts, barcode scanning and PDF reports.
-
-`React` `Vite` `JavaScript`
-
-<a href="https://dashboard-de-controle-de-estoque.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Open-06B6D4?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
-<a href="https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Inventory API
-
-Backend for the inventory system, with JWT authentication and a PostgreSQL database.
-
-`Node.js` `Fastify` `JWT` `PostgreSQL` `Neon`
-
-<a href="https://github.com/NambertAlejandro/Dashboard-de-Controle-de-Estoque-BACK"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🐔 Eleuterio's Poedeiras
-
-Poultry farm management app, designed as an offline-first PWA.
-
-`TypeScript` `Supabase` `PostgreSQL` `PWA`
-
-<a href="https://eleuteriospoedeiras.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Open-06B6D4?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
-<a href="https://github.com/NambertAlejandro/eleuterio-s-poedeiras"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔐 Users REST API
-
-User management backend built as a REST API.
-
-`Node.js` `Express` `REST API`
-
-<a href="https://github.com/NambertAlejandro/backend-users-express"><img src="https://img.shields.io/badge/Repository-Code-111827?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
-
-</td>
-</tr>
-</table>
+## 📈 Meu GitHub
 
 <div align="center">
 
-### 🎓 [NAI Academy](https://nai-academy.vercel.app)
+<img height="165" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=NambertAlejandro&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" />
+<img height="165" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NambertAlejandro&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" />
 
-My AI academy product, live on Vercel — where I turn AI into practical products and training.
+<img alt="Sequência de contribuições" src="https://streak-stats.demolab.com/?user=NambertAlejandro&theme=tokyonight&hide_border=true&locale=pt_BR" />
 
-</div>
+### 🤝 Vamos construir algo útil com IA
 
----
+**[LinkedIn](https://www.linkedin.com/in/nambert-alejandro)** · **[Instagram](https://instagram.com/alejandro_silva_ia)** · **[NAI Academy](https://nai-academy.vercel.app)** · **[nambertalejandrose@gmail.com](mailto:nambertalejandrose@gmail.com)**
 
-## 🧰 Tech stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,nodejs,express,postgres,supabase,vercel,git,github&theme=dark" alt="Tech stack icons"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Claude-AI%20Agents-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI Agents"/>
-<img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Automation"/>
-<img src="https://img.shields.io/badge/Fastify-API-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify"/>
-<img src="https://img.shields.io/badge/JWT-Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's build something useful with AI
-
-**[LinkedIn](https://www.linkedin.com/in/nambert-alejandro)** · **[NAI Academy](https://nai-academy.vercel.app)** · **[nambertalejandrose@gmail.com](mailto:nambertalejandrose@gmail.com)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" width="100%" alt="Footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:06B6D4,50:4F46E5,100:0F172A" />
 
 </div>
