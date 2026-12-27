@@ -46,14 +46,7 @@ Sou instrutor de **full-stack e IA** na **JYNX** — 8 turmas ensinadas, ~20 alu
 | [**Users REST API**](https://github.com/NambertAlejandro/backend-users-express) | Backend de gestão de usuários em Node.js + Express |
 | [**NAI Academy**](https://nai-academy.vercel.app) | Meu produto de IA no ar: treinamento e produtos práticos com inteligência artificial |
 
-## 📈 Meu GitHub
-
 <div align="center">
-
-<img height="165" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=NambertAlejandro&show_icons=true&hide_border=true&theme=tokyonight&locale=pt-br" />
-<img height="165" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NambertAlejandro&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" />
-
-<img alt="Sequência de contribuições" src="https://streak-stats.demolab.com/?user=NambertAlejandro&theme=tokyonight&hide_border=true&locale=pt_BR" />
 
 ### 🤝 Vamos construir algo útil com IA
 
