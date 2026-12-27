@@ -1,8 +1,6 @@
 <div align="center">
 
-# Nambert Alejandro
-
-### AI Automation & Full-Stack Instructor
+<img src="assets/banner.svg" width="100%" alt="Nambert Alejandro — AI Automation and Full-Stack Instructor"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=760&lines=AI+agents+%26+automations+with+Claude+%2B+n8n;Full-stack+apps+with+React%2C+Node.js+%26+PostgreSQL;Teaching+live+cohorts+in+Portuguese%2C+English+%26+Spanish;Building+products+from+S%C3%A3o+Paulo+for+LATAM+%26+US+teams" alt="Typing introduction"/>
