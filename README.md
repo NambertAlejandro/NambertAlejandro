@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=Nambert%20Alejandro&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Automation%20%26%20Full-Stack%20Instructor&descAlignY=58&descSize=20" width="100%" alt="Nambert Alejandro — AI Automation and Full-Stack Instructor"/>
+# Nambert Alejandro
+
+### AI Automation & Full-Stack Instructor
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=760&lines=AI+agents+%26+automations+with+Claude+%2B+n8n;Full-stack+apps+with+React%2C+Node.js+%26+PostgreSQL;Teaching+live+cohorts+in+Portuguese%2C+English+%26+Spanish;Building+products+from+S%C3%A3o+Paulo+for+LATAM+%26+US+teams" alt="Typing introduction"/>
@@ -130,17 +132,6 @@ My AI academy product, live on Vercel — where I turn AI into practical product
 <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Automation"/>
 <img src="https://img.shields.io/badge/Fastify-API-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify"/>
 <img src="https://img.shields.io/badge/JWT-Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-
-</div>
-
----
-
-## 📊 GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NambertAlejandro&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NambertAlejandro&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
 
 </div>
 
